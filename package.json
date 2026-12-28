@@ -39,7 +39,7 @@
   "devDependencies": {
     "@vscode/vsce": "4.1.1",
     "cspell": "^10.7.0",
-    "markdownlint-cli2": "^0.24.2",
+    "markdownlint-cli2": "^0.25.0",
     "ovsx": "1.5.0"
   },
   "extensionPack": [
